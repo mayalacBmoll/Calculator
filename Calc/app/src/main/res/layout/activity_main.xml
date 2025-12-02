@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#121212">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/purple_700"
+        app:title="Calc"
+        app:titleTextColor="@android:color/white" />
+
+    <!-- Display -->
+    <TextView
+        android:id="@+id/display"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:background="#000000"
+        android:textColor="#FFFFFF"
+        android:gravity="end|center_vertical"
+        android:padding="16dp"
+        android:text="0"
+        android:textSize="48sp" />
+
+    <!-- Memory row -->
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="*"
+        android:padding="4dp">
+
+        <TableRow>
+            <Button style="@style/CalcMemBtn" android:id="@+id/btnMC" android:text="MC"/>
+            <Button style="@style/CalcMemBtn" android:id="@+id/btnMR" android:text="MR"/>
+            <Button style="@style/CalcMemBtn" android:id="@+id/btnMplus" android:text="M+"/>
+            <Button style="@style/CalcMemBtn" android:id="@+id/btnMminus" android:text="M-"/>
+            <Button style="@style/CalcMemBtn" android:id="@+id/btnMS" android:text="MS"/>
+            <Button style="@style/CalcMemBtn" android:id="@+id/btnMv" android:text="M∨"/>
+        </TableRow>
+
+    </TableLayout>
+
+    <!-- Main Calculator Buttons -->
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:stretchColumns="*"
+        android:padding="8dp">
+
+        <!-- Row 1 -->
+        <TableRow>
+            <Button style="@style/CalcBtn" android:id="@+id/btnPercent" android:text="%"/>
+            <Button style="@style/CalcBtn" android:id="@+id/btnCE" android:text="CE"/>
+            <Button style="@style/CalcBtn" android:id="@+id/btnC" android:text="C"/>
+            <Button style="@style/CalcBtn" android:id="@+id/btnDel" android:text="⌫"/>
+        </TableRow>
+
+        <!-- Row 2 -->
+        <TableRow>
+            <Button style="@style/CalcBtn" android:id="@+id/btnOneOverX" android:text="1/x"/>
+            <Button style="@style/CalcBtn" android:id="@+id/btnSquare" android:text="x²"/>
+            <Button style="@style/CalcBtn" android:id="@+id/btnSqrt" android:text="√x"/>
+            <Button style="@style/CalcOpBtn" android:id="@+id/btnDivide" android:text="÷"/>
+        </TableRow>
+
+        <!-- Row 3 -->
+        <TableRow>
+            <Button style="@style/CalcBtn" android:id="@+id/btn7" android:text="7"/>
+            <Button style="@style/CalcBtn" android:id="@+id/btn8" android:text="8"/>
+            <Button style="@style/CalcBtn" android:id="@+id/btn9" android:text="9"/>
+            <Button style="@style/CalcOpBtn" android:id="@+id/btnMultiply" android:text="×"/>
+        </TableRow>
+
+        <!-- Row 4 -->
+        <TableRow>
+            <Button style="@style/CalcBtn" android:id="@+id/btn4" android:text="4"/>
+            <Button style="@style/CalcBtn" android:id="@+id/btn5" android:text="5"/>
+            <Button style="@style/CalcBtn" android:id="@+id/btn6" android:text="6"/>
+            <Button style="@style/CalcOpBtn" android:id="@+id/btnMinus" android:text="−"/>
+        </TableRow>
+
+        <!-- Row 5 -->
+        <TableRow>
+            <Button style="@style/CalcBtn" android:id="@+id/btn1" android:text="1"/>
+            <Button style="@style/CalcBtn" android:id="@+id/btn2" android:text="2"/>
+            <Button style="@style/CalcBtn" android:id="@+id/btn3" android:text="3"/>
+            <Button style="@style/CalcOpBtn" android:id="@+id/btnPlus" android:text="+"/>
+        </TableRow>
+
+        <!-- Last Row -->
+        <TableRow>
+            <Button style="@style/CalcBtn" android:id="@+id/btnPlusMinus" android:text="+/-"/>
+            <Button style="@style/CalcBtn" android:id="@+id/btn0" android:text="0"/>
+            <Button style="@style/CalcBtn" android:id="@+id/btnDot" android:text="."/>
+            <Button style="@style/CalcEqualsBtn" android:id="@+id/btnEquals" android:text="="/>
+        </TableRow>
+
+    </TableLayout>
+
+</LinearLayout>
